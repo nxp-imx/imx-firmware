@@ -2,7 +2,7 @@ NXP Software Content Register
 
 --------------------------------------------
 
-Package:                   FwImage_8987, FwImage_9098, FwImage_IW416, FwImage_IW612, FwImage_IW610, FwImage_AW693
+Package:                   FwImage_8987, FwImage_9098, FwImage_IW612, FwImage_IW610, FwImage_AW693
 Outgoing License:          LA_OPT_NXP_Software_License - Production Use, Section 2.3 applies
 License File:              LICENSE.txt
 Package Category:          BSP
